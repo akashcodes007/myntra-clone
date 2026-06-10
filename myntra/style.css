@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.logo img {
+    width: 160px;
+}
+
+.menuBar {
+    display: flex;
+    gap: 30px;
+}
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #dcd4d4;
+    width: 400px;
+    height: 40px;
+    padding-left: 10px;
+    border-radius: 8px;
+}
+
+.text {
+    color: red;
+}
+
+.adjustor {
+    margin-top: -4px;
+}
+
+.inputBar {
+    width: 100%;
+    border: none;
+    background-color: #dcd4d4;
+}
+
+.inputCollector {
+    width: 100%;
+}
+
+input {
+    width: 100%;
+}
+
+.searchIcon img {
+    width: 28px;
+}
+
+.subMenu {
+    display: flex;
+    gap: 20px;
+}
